@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- TikTok LIVE multi-guest button (Nov 2026), measured on a screenshot: 1 unit = 1 stage px.
+       The bodies overlap; the overlap is white. -->
+  <defs>
+    <clipPath id="pc"><path d="M24.18 23.2H31.38A5.8 5.8 0 0 1 37.18 29.01V32.19A2.82 2.82 0 0 1 34.35 35.01H21.21A2.82 2.82 0 0 1 18.38 32.19V29.01A5.8 5.8 0 0 1 24.18 23.2Z"/></clipPath>
+  </defs>
+  <circle cx="13.58" cy="11.56" r="6.57" fill="#fb0e80"/>
+  <circle cx="27.83" cy="13.99" r="5.42" fill="#1eefea"/>
+  <path d="M10.03 21.53H17.17A7.21 7.21 0 0 1 24.38 28.74V32.19A2.82 2.82 0 0 1 21.56 35.01H5.65A2.82 2.82 0 0 1 2.82 32.19V28.74A7.21 7.21 0 0 1 10.03 21.53Z" fill="#fb0e80"/>
+  <path d="M24.18 23.2H31.38A5.8 5.8 0 0 1 37.18 29.01V32.19A2.82 2.82 0 0 1 34.35 35.01H21.21A2.82 2.82 0 0 1 18.38 32.19V29.01A5.8 5.8 0 0 1 24.18 23.2Z" fill="#1eefea"/>
+  <path d="M10.03 21.53H17.17A7.21 7.21 0 0 1 24.38 28.74V32.19A2.82 2.82 0 0 1 21.56 35.01H5.65A2.82 2.82 0 0 1 2.82 32.19V28.74A7.21 7.21 0 0 1 10.03 21.53Z" fill="#fffcff" clip-path="url(#pc)"/>
+</svg>

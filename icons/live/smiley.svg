@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="smiley-mouth">
+      <path d="M16 33 H48.5 A16.25 17.3 0 0 1 16 33 Z"/>
+    </clipPath>
+  </defs>
+  <!-- face -->
+  <circle cx="32" cy="32" r="30" fill="#b4b4b4"/>
+  <!-- eyes -->
+  <ellipse cx="22.3" cy="23.9" rx="3.6" ry="5.1" fill="#292929"/>
+  <ellipse cx="41.8" cy="23.9" rx="3.6" ry="5.1" fill="#292929"/>
+  <!-- open grin -->
+  <path d="M16 33 H48.5 A16.25 17.3 0 0 1 16 33 Z" fill="#292929"/>
+  <!-- tongue -->
+  <ellipse cx="32.25" cy="50" rx="8" ry="7" fill="#929292" clip-path="url(#smiley-mouth)"/>
+</svg>
